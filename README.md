@@ -8,7 +8,7 @@ Building secure APIs and multilingual websites (Arabic · English · Turkish).
 ## 🚀 What I do
 
 - **Backend development** with Python & Flask: REST APIs, authentication, databases
-- **Application security**: password hashing, JWT, role-based access control, file integrity & digital signatures
+- **Application security**: password hashing, JWT, role-based access control
 - **Websites for clients**: responsive, multi-page, multilingual (RTL support included)
 - **C++ & OOP**: my strongest language at university
 
@@ -21,7 +21,6 @@ Building secure APIs and multilingual websites (Arabic · English · Turkish).
 | Project | What it does | Tech |
 |---|---|---|
 | [**SecureShield-RBAC-API**](https://github.com/mohalselwi/SecureShield-RBAC-API) | Role-Based Access Control API: bcrypt password hashing, JWT login, admin-only routes, token revocation on logout, and security logging of denied attempts | Python, Flask, PyJWT, SQLite |
-| [**TrustVerify**](https://github.com/mohalselwi/TrustVerify) | CLI tool that proves files were not tampered with: SHA-256 manifest + RSA digital signature | Python, hashlib, cryptography |
 | [**Elite Tercüme**](https://github.com/mohalselwi/elite-tercume) | Website for a translation office in Ankara, with 4 pages and a Turkish / Arabic / English language switcher | HTML, CSS, JavaScript |
 | [**Taskaty**](https://github.com/mohalselwi/taskaty) | Simple command-line task manager (add, list, check tasks) | Python, argparse |
 
@@ -34,7 +33,7 @@ Building secure APIs and multilingual websites (Arabic · English · Turkish).
 | **Languages** | C++ · Python · JavaScript · HTML/CSS |
 | **Backend** | Flask · REST APIs · JWT · bcrypt |
 | **Database** | SQLite |
-| **Security** | Hashing · Digital signatures (RSA) · RBAC · Logging |
+| **Security** | Hashing · JWT · RBAC · Logging |
 | **Tools** | Git · GitHub |
 
 **C++:** OOP, STL, data structures, pointers & references
