@@ -1,79 +1,59 @@
-# Hi, I'm Mohammed Selwi 👋
+# Hi, I'm Mohammed Alselwi 👋
 
-### Software Engineering Student | Aspiring Backend & Full-Stack Developer
-
-Welcome to my GitHub profile! 
-
-I'm a Software Engineering student passionate about programming, software development, and building practical applications.
-
-I enjoy learning new technologies, solving programming problems, and turning ideas into real-world projects.
+**Software Engineering student · Backend & Web developer**
+Building secure APIs and multilingual websites (Arabic · English · Turkish).
 
 ---
 
-### 👨‍💻 About Me
+## 🚀 What I do
 
-- 🎓 Software Engineering Student
-- 💻 Interested in Backend & Full-Stack Development
-- 🔐 Interested in Application Security
-- 🌱 Currently improving my C++, OOP, and Python skills
-- 🚀 Working on practical programming projects
-- 🎯 Goal: Become a skilled Full-Stack Software Developer
+- **Backend development** with Python & Flask: REST APIs, authentication, databases
+- **Application security**: password hashing, JWT, role-based access control, file integrity & digital signatures
+- **Websites for clients**: responsive, multi-page, multilingual (RTL support included)
+- **C++ & OOP**: my strongest language at university
+
+> 💼 Open to freelance web projects. See the contact section below.
 
 ---
 
-### 🛠️ Technical Skills
+## 📂 Featured Projects
 
-**Programming Languages**
-- C++ – Strongest Programming Language
-- Python – Developing
-- HTML – Basic
+| Project | What it does | Tech |
+|---|---|---|
+| [**SecureShield-RBAC-API**](https://github.com/mohalselwi/SecureShield-RBAC-API) | Role-Based Access Control API: bcrypt password hashing, JWT login, admin-only routes, token revocation on logout, and security logging of denied attempts | Python, Flask, PyJWT, SQLite |
+| [**TrustVerify**](https://github.com/mohalselwi/TrustVerify) | CLI tool that proves files were not tampered with: SHA-256 manifest + RSA digital signature | Python, hashlib, cryptography |
+| [**Elite Tercüme**](https://github.com/mohalselwi/elite-tercume) | Website for a translation office in Ankara, with 4 pages and a Turkish / Arabic / English language switcher | HTML, CSS, JavaScript |
+| [**Taskaty**](https://github.com/mohalselwi/taskaty) | Simple command-line task manager (add, list, check tasks) | Python, argparse |
 
-**C++ Concepts**
-- Functions & Arrays
-- Structs & Enums
-- Pointers & References
-- Object-Oriented Programming (OOP)
-- Classes & Objects
-- Access Specifiers (Private & Public)
-- Setters & Getters
-- Constructors & Destructors
-- Inheritance & Polymorphism
-- STL & Data Structures
+---
 
-**Web Development**
-- Flask – Beginner
-- REST APIs – Basic
+## 🛠️ Tech Stack
 
-**Currently Learning**
+| Area | Tools |
+|---|---|
+| **Languages** | C++ · Python · JavaScript · HTML/CSS |
+| **Backend** | Flask · REST APIs · JWT · bcrypt |
+| **Database** | SQLite |
+| **Security** | Hashing · Digital signatures (RSA) · RBAC · Logging |
+| **Tools** | Git · GitHub |
+
+**C++:** OOP, STL, data structures, pointers & references
+
+---
+
+## 🌱 Currently Learning
+
 - Data Structures & Algorithms
-- HTML & CSS
-- JavaScript
-- Backend Development
-- Full-Stack Web Development
-
-### 📂 Featured Projects
-
-- [SecureShield-RBAC-API](https://github.com/mohalselwi/SecureShield-RBAC-API)
-- [TrustVerify](https://github.com/mohalselwi/TrustVerify)
-- [elite-tercume](https://github.com/mohalselwi/elite-tercume)
-- [taskaty](https://github.com/mohalselwi/taskaty)
+- Database design
+- Full-stack web development (JavaScript, modern frontend)
 
 ---
 
-### 📚 Currently Learning
+## 📫 Contact
 
-- Advanced C++ and OOP
-- Backend Development
-- Web Development
-- Database Design
-- Software Engineering Principles
+- 📧 Email: [mohalselwi111@gmail.com](mailto:mohalselwi111@gmail.com)
+- 💼 LinkedIn: [linkedin.com/in/mohalselwi](https://www.linkedin.com/in/mohalselwi)
 
 ---
 
-### 📫 Connect With Me
-
-- GitHub: [@mohalselwi](https://github.com/mohalselwi)
-
----
-
-⭐ Always learning, building, and improving!
+⭐ Always learning, building, and improving.
