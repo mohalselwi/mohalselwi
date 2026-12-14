@@ -21,27 +21,35 @@ I enjoy learning new technologies, solving programming problems, and turning ide
 
 ---
 
-### 🛠️ Technologies & Skills
+### 🛠️ Technical Skills
 
 **Programming Languages**
-- C++
-- Python
-- HTML
+- C++ – Strongest Programming Language
+- Python – Developing
+- HTML – Basic
 
-**Backend & Development**
-- Python
-- Flask
-- REST APIs
-
-**Database**
-- SQL
-
-**Core Concepts**
+**C++ Concepts**
+- Functions & Arrays
+- Structs & Enums
+- Pointers & References
 - Object-Oriented Programming (OOP)
-- Data Structures & Algorithms
-- Problem Solving
+- Classes & Objects
+- Access Specifiers (Private & Public)
+- Setters & Getters
+- Constructors & Destructors
+- Inheritance & Polymorphism
+- STL & Data Structures
 
----
+**Web Development**
+- Flask – Beginner
+- REST APIs – Basic
+
+**Currently Learning**
+- Data Structures & Algorithms
+- HTML & CSS
+- JavaScript
+- Backend Development
+- Full-Stack Web Development
 
 ### 📂 Featured Projects
 
